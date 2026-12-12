@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1710
+# TOTAL: 1711
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -778,6 +778,7 @@ payload:
   - DOMAIN-SUFFIX,jiaoyanyun.com
   - DOMAIN-SUFFIX,jieyoutsg.com
   - DOMAIN-SUFFIX,jieyunwangluokeji.com
+  - DOMAIN-SUFFIX,jijia-co.com
   - DOMAIN-SUFFIX,jiliuwang.net
   - DOMAIN-SUFFIX,jinbizhihui.com
   - DOMAIN-SUFFIX,jingheiot.com
